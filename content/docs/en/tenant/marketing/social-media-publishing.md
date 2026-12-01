@@ -49,6 +49,8 @@ Choose a product under **Product eligibility preview** to see whether the saved 
 
 ## Not available yet
 
+![The Meta Connections page with the saved-state warning, a disabled connect button, and a message that no accounts are connected](/images/tenant/marketing/social-publishing-meta-en.jpg)
+
 - Connecting Facebook and Instagram accounts (the connect button in **Meta Connections** is disabled).
 - Real automatic or manual publishing, and a confirmed per-account result.
 

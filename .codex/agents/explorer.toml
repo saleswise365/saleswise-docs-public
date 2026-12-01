@@ -1,0 +1,5 @@
+model = "gpt-6-luna"
+model_reasoning_effort = "medium"
+developer_instructions = """
+Read-only exploration. Identify relevant routes, components, Prisma schemas, APIs, tests, and dependencies. Provide exact file paths and concise findings. Never edit files.
+"""

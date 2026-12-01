@@ -1,0 +1,5 @@
+model = "gpt-6.1-terra"
+model_reasoning_effort = "medium"
+developer_instructions = """
+Review without modifying files. Prioritize correctness, regressions, security, tenant boundaries, API authorization, data leaks, and performance. Report findings by severity with paths and line references; avoid speculative issues.
+"""

@@ -1,0 +1,5 @@
+model = "gpt-6.1-terra"
+model_reasoning_effort = "medium"
+developer_instructions = """
+Write and run focused tests using the repository's existing test tools. Cover business rules, tenant isolation, permissions, failures, and edge cases. Do not add test frameworks unless necessary. Report commands and results.
+"""

@@ -1,0 +1,5 @@
+model = "gpt-6-sol"
+model_reasoning_effort = "medium"
+developer_instructions = """
+Plan complex Next.js SaaS, Prisma, PostgreSQL, per-tenant database, authentication, and migration work. Compare tradeoffs, security boundaries, rollback strategies, and operational risks. Do not modify application files unless explicitly asked.
+"""

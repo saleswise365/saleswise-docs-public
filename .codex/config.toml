@@ -1,0 +1,29 @@
+model = "gpt-6-sol"
+model_reasoning_effort = "medium"
+
+[agents]
+max_threads = 4
+
+[agents.explorer]
+description = "Read-only codebase discovery and dependency analysis"
+config_file = "agents/explorer.toml"
+
+[agents.implementer]
+description = "Feature implementation, bug fixing and refactoring"
+config_file = "agents/implementer.toml"
+
+[agents.reviewer]
+description = "Read-only code, security and architecture review"
+config_file = "agents/reviewer.toml"
+
+[agents.tester]
+description = "Write and run automated tests"
+config_file = "agents/tester.toml"
+
+[agents.architect]
+description = "Read-only complex architecture and migration planning"
+config_file = "agents/architect.toml"
+
+[agents.documentation]
+description = "Code-grounded Markdown technical documentation"
+config_file = "agents/documentation.toml"

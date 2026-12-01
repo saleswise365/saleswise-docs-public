@@ -16,6 +16,41 @@ function containsLocale(node: PageTreeNode, lang: string): boolean {
   return false;
 }
 
+/**
+ * Order of the store administration sections. The sidebar is generated from the content tree, so the
+ * planned reading order is applied here instead of relying on directory names.
+ */
+const TENANT_SECTION_ORDER = [
+  "getting-started",
+  "settings",
+  "catalog",
+  "inventory",
+  "sales",
+  "people",
+  "marketing",
+  "dashboard",
+  "reports",
+  "view-shops",
+];
+
+function tenantSectionRank(node: PageTreeNode): number {
+  const key =
+    node.type === "folder"
+      ? node.$ref?.folder.split("/").at(-1)
+      : node.type === "page"
+        ? node.url.split("/").at(-1)
+        : undefined;
+  const index = TENANT_SECTION_ORDER.indexOf(key ?? "");
+  return index === -1 ? TENANT_SECTION_ORDER.length : index;
+}
+
+function sortTenantChildren(children: PageTreeNode[]): PageTreeNode[] {
+  return children
+    .map((child, index) => ({ child, index }))
+    .sort((a, b) => tenantSectionRank(a.child) - tenantSectionRank(b.child) || a.index - b.index)
+    .map((entry) => entry.child);
+}
+
 function localizeNode(node: PageTreeNode, lang: string): PageTreeNode {
   if (node.type === "page")
     return {
@@ -30,7 +65,17 @@ function localizeNode(node: PageTreeNode, lang: string): PageTreeNode {
       support: "المساعدة",
       tenant: "إدارة المتجر",
       platform: "إدارة سيلزوايز",
+      "getting-started": "البدء والتنقل",
+      settings: "المتاجر والإعدادات",
+      catalog: "المنتجات والكتالوج",
+      inventory: "المخزون والموردون",
+      sales: "المبيعات والطلبات",
+      people: "العملاء والفريق",
+      marketing: "التسويق والتواصل",
+      dashboard: "لوحات المعلومات",
+      reports: "التقارير",
     };
+    const children = node.children.map((child) => localizeNode(child, lang));
     return {
       ...node,
       name:
@@ -43,7 +88,7 @@ function localizeNode(node: PageTreeNode, lang: string): PageTreeNode {
             url: node.index.url.replace(/^\/docs\/(en|ar)(?=\/|$)/, "/$1/docs"),
           }
         : undefined,
-      children: node.children.map((child) => localizeNode(child, lang)),
+      children: folderName === "tenant" ? sortTenantChildren(children) : children,
     };
   }
   return node;

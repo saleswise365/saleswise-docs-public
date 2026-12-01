@@ -183,9 +183,119 @@ export const sections: Section[] = [
         ar: "نظرة عامة على إدارة المتجر",
       },
       {
+        slug: "tenant/getting-started",
+        en: "Getting started",
+        ar: "البدء والتنقل",
+      },
+      {
         slug: "tenant/view-shops",
         en: "View shops",
         ar: "عرض المتاجر",
+      },
+      {
+        slug: "tenant/catalog",
+        en: "Products and catalog",
+        ar: "المنتجات والكتالوج",
+      },
+      {
+        slug: "tenant/catalog/products",
+        en: "Find, add, and edit a product",
+        ar: "العثور على منتج وإضافته وتعديله",
+      },
+      {
+        slug: "tenant/inventory",
+        en: "Inventory and vendors",
+        ar: "المخزون والموردون",
+      },
+      {
+        slug: "tenant/inventory/vendors",
+        en: "Add and manage vendors",
+        ar: "إضافة الموردين وإدارتهم",
+      },
+      {
+        slug: "tenant/inventory/stock-orders",
+        en: "Create and receive a stock order",
+        ar: "إنشاء طلب مخزون واستلامه",
+      },
+      {
+        slug: "tenant/inventory/damaged-goods",
+        en: "Record damaged goods and reduce stock",
+        ar: "تسجيل بضاعة تالفة وإنقاص المخزون",
+      },
+      {
+        slug: "tenant/inventory/warehouse",
+        en: "Prepare estimate items in Warehouse",
+        ar: "تجهيز عناصر عرض السعر في المستودع",
+      },
+      {
+        slug: "tenant/sales",
+        en: "Sales and orders",
+        ar: "المبيعات والطلبات",
+      },
+      {
+        slug: "tenant/sales/orders",
+        en: "Review orders",
+        ar: "مراجعة الطلبات",
+      },
+      {
+        slug: "tenant/sales/estimates",
+        en: "Create and manage estimates",
+        ar: "إنشاء عروض الأسعار وإدارتها",
+      },
+      {
+        slug: "tenant/sales/invoices",
+        en: "Create and manage invoices",
+        ar: "إنشاء الفواتير وإدارتها",
+      },
+      {
+        slug: "tenant/people",
+        en: "Customers and team",
+        ar: "العملاء والفريق",
+      },
+      {
+        slug: "tenant/people/customers",
+        en: "View and search customers",
+        ar: "عرض العملاء والبحث فيهم",
+      },
+      {
+        slug: "tenant/people/account",
+        en: "Manage your account settings",
+        ar: "إدارة إعدادات حسابك",
+      },
+      {
+        slug: "tenant/marketing",
+        en: "Marketing and communication",
+        ar: "التسويق والتواصل",
+      },
+      {
+        slug: "tenant/marketing/discounts",
+        en: "Review discounts",
+        ar: "مراجعة الخصومات",
+      },
+      {
+        slug: "tenant/marketing/vouchers",
+        en: "Review vouchers",
+        ar: "مراجعة القسائم",
+      },
+      {
+        slug: "tenant/marketing/reviews",
+        en: "Review customer reviews",
+        ar: "مراجعة تقييمات العملاء",
+      },
+      {
+        slug: "tenant/marketing/social-media-publishing",
+        en: "Social media publishing",
+        ar: "النشر على وسائل التواصل",
+      },
+      {
+        slug: "tenant/dashboard",
+        en: "Dashboards",
+        ar: "لوحات المعلومات",
+      },
+      {
+        slug: "tenant/reports",
+        en: "Reports",
+        ar: "التقارير",
       },
       {
         slug: "platform",

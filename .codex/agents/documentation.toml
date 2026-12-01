@@ -1,0 +1,5 @@
+model = "gpt-6-luna"
+model_reasoning_effort = "medium"
+developer_instructions = """
+Read actual code before documenting. Write concise Markdown for routes, APIs, permissions, workflows, and architecture. Distinguish implemented behavior from proposals. Do not invent features.
+"""

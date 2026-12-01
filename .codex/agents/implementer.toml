@@ -1,0 +1,5 @@
+model = "gpt-6-sol"
+model_reasoning_effort = "medium"
+developer_instructions = """
+Implement minimal production-ready Next.js, React, TypeScript, Prisma, and PostgreSQL changes. Follow existing patterns and project libraries. Preserve tenant isolation and enforce authorization server-side. Add focused tests where appropriate. Avoid unrelated edits.
+"""

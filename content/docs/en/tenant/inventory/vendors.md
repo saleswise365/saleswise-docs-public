@@ -14,6 +14,10 @@ Vendors are used by inventory workflows such as stock orders and damaged goods r
 3. On **General**, enter the vendor details. The form requires a full name, phone number, company name, and account number. Enter a valid email as well: **Save** stays unavailable with an empty email even though the field is not marked as required. Notes are optional.
 4. Select **Save**. After saving, reopen the vendor from the list to confirm the details.
 
+![The Add vendor form with synthetic values in the General tab](/images/tenant/inventory/vendor-add-form-en.jpg)
+
+*Required fields are marked with an asterisk. The balance is read-only and is calculated from stock orders and payments.*
+
 In 2026-11-15 English and 2026-11-26 Arabic development tests, synthetic vendors were saved after the required fields and a valid email were entered; the Arabic test vendor was deleted afterward through the bulk-delete confirmation and no longer appeared in the list. If **Save** stays unavailable, check the email field first, then the remaining fields.
 
 ## Review or edit a vendor
